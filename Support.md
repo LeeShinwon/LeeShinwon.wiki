@@ -31,15 +31,15 @@ Play Melody is a camera-based music app that lets you **play melodies with your 
 1. **Flow:** **Welcome → Guide → Practice → Play**  
 
 2. **Welcome & Guide:** Read the brief intro and guidance. When prompted, **allow Camera** access.  
-<img width="300" height="239" alt="welcome" src="https://github.com/user-attachments/assets/09698d5d-7072-4b1a-8bbc-7348e71d1841" />
-<img width="300" height="239" alt="guide" src="https://github.com/user-attachments/assets/8ae8c9eb-a430-408c-ae28-2725c45ee914" />
+   <img width="300" height="239" alt="welcome" src="https://github.com/user-attachments/assets/09698d5d-7072-4b1a-8bbc-7348e71d1841" />
+   <img width="300" height="239" alt="guide" src="https://github.com/user-attachments/assets/8ae8c9eb-a430-408c-ae28-2725c45ee914" />
 
 3. **Practice:** Learn the **hand gestures that match each note** (e.g., pinch patterns). Follow on-screen cues until you can reliably trigger the right notes.  
-<img width="300" height="239" alt="practice" src="https://github.com/user-attachments/assets/09629fe5-8ec7-48fd-92df-e6d914512139" />
+   <img width="300" height="239" alt="practice" src="https://github.com/user-attachments/assets/09629fe5-8ec7-48fd-92df-e6d914512139" />
 
 4. **Play:** Choose song and **try a simple performance**.  
-<img width="300" height="239" alt="play flow" src="https://github.com/user-attachments/assets/442d9fba-cfed-41e8-8a0a-5be47017f878" />
-<img width="300" height="239" alt="play" src="https://github.com/user-attachments/assets/876eb1c3-e1e9-4436-a3fb-fd41dac233c2" />
+   <img width="300" height="239" alt="play flow" src="https://github.com/user-attachments/assets/442d9fba-cfed-41e8-8a0a-5be47017f878" />
+   <img width="300" height="239" alt="play" src="https://github.com/user-attachments/assets/876eb1c3-e1e9-4436-a3fb-fd41dac233c2" />
 
 
 ---
@@ -101,16 +101,15 @@ Play Melody는 **손가락 제스처로 멜로디를 연주**하는 카메라 �
 1. **진행 순서:** **Welcome → Guide → Practice → Play**  
 
 2. **Welcome & Guide:** 간단한 소개와 안내를 읽고, 요청 시 **카메라 권한을 허용**하세요.  
-<img width="300" height="239" alt="welcome" src="https://github.com/user-attachments/assets/09698d5d-7072-4b1a-8bbc-7348e71d1841" />
-<img width="300" height="239" alt="guide" src="https://github.com/user-attachments/assets/8ae8c9eb-a430-408c-ae28-2725c45ee914" />
-<br>
+   <img width="300" height="239" alt="welcome" src="https://github.com/user-attachments/assets/09698d5d-7072-4b1a-8bbc-7348e71d1841" />
+   <img width="300" height="239" alt="guide" src="https://github.com/user-attachments/assets/8ae8c9eb-a430-408c-ae28-2725c45ee914" />
 
 3. **Practice:** **각 음과 매칭되는 손동작**(핀치 등)을 익힙니다. 화면 안내에 따라 정확히 인식될 때까지 연습하세요.  
-<img width="300" height="239" alt="practice" src="https://github.com/user-attachments/assets/09629fe5-8ec7-48fd-92df-e6d914512139" />
+   <img width="300" height="239" alt="practice" src="https://github.com/user-attachments/assets/09629fe5-8ec7-48fd-92df-e6d914512139" />
 
 4. **Play:** 곡을 선택하고 **간단한 연주**를 해보세요.  
-<img width="300" height="239" alt="play flow" src="https://github.com/user-attachments/assets/442d9fba-cfed-41e8-8a0a-5be47017f878" />
-<img width="300" height="239" alt="play" src="https://github.com/user-attachments/assets/876eb1c3-e1e9-4436-a3fb-fd41dac233c2" />
+   <img width="300" height="239" alt="play flow" src="https://github.com/user-attachments/assets/442d9fba-cfed-41e8-8a0a-5be47017f878" />
+   <img width="300" height="239" alt="play" src="https://github.com/user-attachments/assets/876eb1c3-e1e9-4436-a3fb-fd41dac233c2" />
 
 ---
 
