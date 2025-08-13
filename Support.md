@@ -26,14 +26,20 @@ Play Melody is a camera-based music app that lets you **play melodies with your 
 ---
 
 ### Get Started
-1. **Open the app** and tap **Start**.  
-   ![Tap Start](images/pm-start.png "Tap Start to begin")
-2. **Grant Camera access** when prompted.  
-   ![Allow Camera](images/pm-camera-permission.png "Allow Camera access")
-3. **Hold your hand in front of the iPad camera.** Pinch or move your fingers to trigger notes.  
-   ![Hand tracking guide](images/pm-hand-guide.png "Hand tracking guide")
-4. Follow on-screen cues to complete a simple melody.  
-   ![In-practice overlay](images/pm-practice-overlay.png "Practice overlay")
+## Get Started
+
+1. **Flow:** **Welcome → Guide → Practice → Play**  
+   ![Flow overview](images/pm-flow.png "Welcome → Guide → Practice → Play")
+
+2. **Welcome & Guide:** Read the brief intro and guidance. When prompted, **allow Camera** access.  
+   ![Welcome screen](images/pm-welcome.png "Welcome")  
+   ![Guide screen](images/pm-guide.png "Guide")
+
+3. **Practice:** Learn the **hand gestures that match each note** (e.g., pinch patterns). Follow on-screen cues until you can reliably trigger the right notes.  
+   ![Practice gestures](images/pm-practice.png "Practice — learn gestures that map to notes")
+
+4. **Play:** Choose options (e.g., **song / hand mode / difficulty**) and **try a simple performance**.  
+   ![Play options](images/pm-play.png "Play — pick options and perform")
 
 ---
 
@@ -89,14 +95,20 @@ Play Melody는 **손가락 제스처로 멜로디를 연주**하는 카메라 �
 ---
 
 ### 시작하기
-1. 앱을 실행하고 **Start** 버튼을 탭하세요.  
-   ![시작](images/pm-start.png "Start 버튼 탭")
-2. 요청 시 **카메라 접근 권한**을 허용하세요.  
-   ![카메라 허용](images/pm-camera-permission.png "카메라 접근 허용")
-3. **iPad 전면 카메라**에 손을 비추고 핀치/손가락 움직임으로 음을 연주하세요.  
-   ![손 추적 가이드](images/pm-hand-guide.png "손 추적 가이드")
-4. 화면 안내를 따라 간단한 멜로디를 완성하세요.  
-   ![연습 오버레이](images/pm-practice-overlay.png "연습 오버레이")
+## 시작하기
+
+1. **진행 순서:** **Welcome → Guide → Practice → Play**  
+   ![플로우 개요](images/pm-flow.png "Welcome → Guide → Practice → Play")
+
+2. **Welcome & Guide:** 간단한 소개와 안내를 읽고, 요청 시 **카메라 권한을 허용**하세요.  
+   ![웰컴 화면](images/pm-welcome.png "Welcome")  
+   ![가이드 화면](images/pm-guide.png "Guide")
+
+3. **Practice:** **각 음과 매칭되는 손동작**(핀치 등)을 익힙니다. 화면 안내에 따라 정확히 인식될 때까지 연습하세요.  
+   ![연습 제스처](images/pm-practice.png "Practice — 음과 손동작 매칭 익히기")
+
+4. **Play:** **노래/손 모드/난이도** 등의 옵션을 선택하고 **간단한 연주**를 해보세요.  
+   ![플레이 옵션](images/pm-play.png "Play — 옵션 선택 후 연주")
 
 ---
 
