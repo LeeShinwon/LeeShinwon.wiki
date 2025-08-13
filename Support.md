@@ -13,7 +13,7 @@ _Last updated: 2025-08-14_
 - **Contact:** [leeshin1130@gmail.com](mailto:leeshin1130@gmail.com)
 - **Privacy Policy:** (link to your Privacy Policy wiki page)
 - **Report a Bug / Request a Feature:** (link to GitHub Issues or form)
-- **Supported Platforms:** iPad (iPadOS 17+)
+- **Supported Platforms:** Mac (macOS 15+)
 
 ---
 
@@ -76,7 +76,7 @@ A. Yes. If alignment looks flipped after rotation, return to the home screen and
 - **문의 이메일:** [leeshin1130@gmail.com](mailto:leeshin1130@gmail.com)
 - **개인정보 처리방침:** (위키의 정책 페이지 링크)
 - **버그 신고 / 기능 제안:** (GitHub Issues 또는 폼 링크)
-- **지원 플랫폼:** iPad (iPadOS 17+)
+- **지원 플랫폼:** Mac (macOS 15+)
 
 ---
 
