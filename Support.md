@@ -60,7 +60,7 @@ A. Yes. If alignment looks flipped after rotation, return to the home screen and
 ---
 
 ### Known Issues
-- [ ] On very dim lighting, detection accuracy drops.
+- On very dim lighting, detection accuracy drops.
 
 ---
 
@@ -123,7 +123,7 @@ A. 홈으로 돌아갔다가 연습 화면에 다시 들어오면 정상화됩�
 ---
 
 ### 알려진 이슈
-- [ ] 매우 낮은 조도에서 인식률 저하
+- 매우 낮은 조도에서 인식률 저하
 
 ---
 
