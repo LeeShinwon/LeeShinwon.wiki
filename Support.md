@@ -11,7 +11,7 @@ _Last updated: 2025-08-14_
 
 ### Quick Links
 - **Contact:** [leeshin1130@gmail.com](mailto:leeshin1130@gmail.com)
-- **Privacy Policy:** (link to your Privacy Policy wiki page)
+- **Privacy Policy:** (https://github.com/LeeShinwon/LeeShinwon/wiki/Privacy-Policy)
 - **Report a Bug / Request a Feature:** (link to GitHub Issues or form)
 - **Supported Platforms:** Mac (macOS 15+)
 
@@ -20,8 +20,6 @@ _Last updated: 2025-08-14_
 ### What is Play Melody?
 Play Melody is a camera-based music app that lets you **play melodies with your fingers** using real-time hand tracking.  
 > Requires **Camera** permission. No microphone needed. Frames are processed **on-device** and **not stored or transmitted**.
-
-![App home screen](images/pm-home.png "Home — Play Melody")
 
 ---
 
@@ -81,7 +79,7 @@ A. Yes. If alignment looks flipped after rotation, return to the home screen and
 
 ### 빠른 링크
 - **문의 이메일:** [leeshin1130@gmail.com](mailto:leeshin1130@gmail.com)
-- **개인정보 처리방침:** (위키의 정책 페이지 링크)
+- **개인정보 처리방침:** (https://github.com/LeeShinwon/LeeShinwon/wiki/Privacy-Policy)
 - **버그 신고 / 기능 제안:** (GitHub Issues 또는 폼 링크)
 - **지원 플랫폼:** Mac (macOS 15+)
 
@@ -90,8 +88,6 @@ A. Yes. If alignment looks flipped after rotation, return to the home screen and
 ### 앱 소개
 Play Melody는 **손가락 제스처로 멜로디를 연주**하는 카메라 기반 음악 앱입니다.  
 > **카메라 권한**이 필요합니다. 마이크는 사용하지 않습니다. 카메라 프레임은 **기기 내(On-Device)** 에서 처리되며 **저장·전송되지 않습니다**.
-
-![앱 홈 화면](images/pm-home.png "홈 — Play Melody")
 
 ---
 
